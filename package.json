@@ -1,0 +1,7 @@
+{
+  "name": "zhao-recruitment-cv",
+  "private": true,
+  "type": "module",
+  "description": "Indeed candidate list -> Lark Base sync and CV analysis queue",
+  "scripts": { "test": "node --test tests/*.test.js" }
+}
